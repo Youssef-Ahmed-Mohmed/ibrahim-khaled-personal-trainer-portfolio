@@ -3,3 +3,11 @@ node_modules
 .env*.local
 *.tsbuildinfo
 next-env.d.ts
+
+# Keep personal gym photos, client transformations, and certificate scans out of commits.
+public/img/*.jpg
+public/img/*.jpeg
+public/img/*.webp
+public/img/*.png
+!public/img/ik-logo.png
+public/img/cert-clean/

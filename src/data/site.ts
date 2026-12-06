@@ -12,12 +12,10 @@ export const certs = [
   { img: "cert-titanium.jpg", title: "Certified Fitness Program Training", ar: "برنامج تدريب اللياقة · Titanium Gym وWorld Gym", en: "Titanium Gym & World Gym · 2023", alt: "Titanium Gym and World Gym fitness training certificate" },
 ];
 export const gallery = [
-  { img: "about.jpg", alt: "Coach Ibrahim in the gym" },
-  { img: "bg-contact.jpg", alt: "Coach Ibrahim training with dumbbells" },
-  { img: "bg-packages.jpg", alt: "Coach Ibrahim preparing for a deadlift" },
-  { img: "bg-services.jpg", alt: "Coach Ibrahim training with dumbbells" },
-  { img: "cert-holder.jpg", alt: "Coach Ibrahim holding his NASM certificate" },
-  { img: "hero.jpg", alt: "Coach Ibrahim lifting a barbell" },
+  { img: "gal-curl", alt: "Coach Ibrahim doing a barbell curl" },
+  { img: "gal-deadlift", alt: "Coach Ibrahim setting up a deadlift" },
+  { img: "gal-red", alt: "Coach Ibrahim training in a red-lit gym" },
+  { img: "gal-tee", alt: "Coach Ibrahim in the gym" },
 ];
 export const services = [
   { ar: ["تقييم شامل", "بنراجع مستواك وأهدافك ونمط حياتك عشان نحدد أنسب نقطة تبدأ منها."], en: ["Assessments", "We check your level, goals and lifestyle to find the right starting point."] },

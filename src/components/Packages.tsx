@@ -22,7 +22,7 @@ const nutritionFeatures = [
 export default function Packages() {
   return (
     <section id="packages" className="packages-section">
-      <Bleed img="bg-packages" start />
+      <Bleed img="gal-deadlift" start />
       <div className="wrap">
         <h2 className="rv"><Bi ar="الباقات" en="Packages" /></h2>
         <p className="lead rv"><Bi ar="اختار مدة المتابعة المناسبة لهدفك، أو ابدأ بخطة تغذية مستقلة." en="Choose the coaching term that fits your goal, or start with a standalone nutrition plan." /></p>

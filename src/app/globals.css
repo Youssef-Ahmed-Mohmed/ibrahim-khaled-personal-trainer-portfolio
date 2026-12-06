@@ -171,7 +171,7 @@ nav .wrap {
   inset-block: 0;
   inset-inline-end: 0;
   width: min(58%, 720px);
-  background: url(/img/hero-neon.png) center 20% / cover;
+  background: url(/img/hero.jpg) center 20% / cover;
   -webkit-mask-image: linear-gradient(to var(--fade), #000 55%, transparent);
   mask-image: linear-gradient(to var(--fade), #000 55%, transparent);
   opacity: 0.95;
@@ -1427,7 +1427,7 @@ html[dir="rtl"] .btn::after {
 .hero .ph {
   inset-block: -2%;
   width: min(66%, 860px);
-  background: url(/img/hero-neon.png) 50% 38% / cover;
+  background: url(/img/hero.jpg) 50% 38% / cover;
   mix-blend-mode: screen;
   opacity: 0.92;
   filter: contrast(1.1) saturate(1.1);

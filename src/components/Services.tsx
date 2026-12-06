@@ -6,7 +6,7 @@ import { d } from "@/lib/rv";
 export default function Services() {
   return (
     <section id="services">
-      <Bleed img="bg-services" />
+      <Bleed img="gal-red" />
       <div className="wrap">
         <h2 className="rv"><Bi ar="الخدمات اللي هتستفيد بيها" en="What you get" /></h2>
         <p className="lead rv" style={d(1, 0.1)}><Bi ar="من أول تقييم لحد ما تحقق هدفك، كل خطوة هتكون متظبطة على احتياجك." en="From the first assessment to the result, every step is set up for you." /></p>
