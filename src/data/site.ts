@@ -37,8 +37,11 @@ export const levels = [
   { ar: "مستواي: متقدم", en: "Level: advanced" },
 ];
 export const transformations = [
-  { img: "gal-curl.jpg", months: 8 }, { img: "gal-deadlift.jpg", months: 8 }, { img: "gal-red.jpg", months: 6 },
-  { img: "gal-tee.jpg", months: 4 }, { img: "about.jpg", months: 2 },
+  { img: "tr-8.png", months: 8 },
+  { img: "tr-8b.png", months: 8 },
+  { img: "tr-6.png", months: 6 },
+  { img: "tr-4.png", months: 4 },
+  { img: "tr-2.png", months: 2 },
 ];
 export const questions = [
   { ar: "إيه هدفك؟", en: "What’s your goal?", options: [
