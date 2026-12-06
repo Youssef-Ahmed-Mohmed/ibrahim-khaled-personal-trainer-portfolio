@@ -1,15 +1,15 @@
 export const certs = [
-  { img: "cert-clean/cert-nasm.jpg", title: "NASM Certified Personal Trainer", ar: "مدرب شخصي معتمد من NASM", en: "NCCA-accredited personal training", alt: "NASM Certified Personal Trainer certificate" },
-  { img: "cert-clean/cert-ace.jpg", title: "Strength & Conditioning Specialist", ar: "أخصائي القوة والإعداد البدني من ACE", en: "ACE-approved course · 3.00 CECs", alt: "ACE Strength and Conditioning Specialist certificate of completion" },
-  { img: "cert-clean/cert-tass-sc.jpg", title: "TASS Strength & Conditioning Specialist", ar: "أخصائي القوة والإعداد البدني · 80 ساعة", en: "26 March 2026 · 80 hours", alt: "TASS Strength & Conditioning Specialist certificate" },
-  { img: "cert-clean/Egyptian Red Crescent Training Certificate.png", title: "First Aid & Basic Life Support", ar: "الإسعافات الأولية ودعم الحياة الأساسي · الهلال الأحمر المصري", en: "Egyptian Red Crescent · June 2025", alt: "Egyptian Red Crescent First Aid and Basic Life Support certificate" },
-  { img: "cert-clean/Official European Sports Science Certificate.png", title: "Anatomy, Kinesiology & Biomechanics", ar: "التشريح وعلم الحركة والميكانيكا الحيوية · INSEP PRO", en: "INSEP PRO · 80 hours · October 2024", alt: "INSEP PRO Anatomy, Kinesiology and Biomechanics certificate" },
-  { img: "cert-clean/Ibrahim Khaled’s INSEP Professional Certificate.png", title: "Anatomie, Kinésiologie et Biomécanique", ar: "التشريح وعلم الحركة والميكانيكا الحيوية · الشهادة الفرنسية", en: "INSEP PRO · French certificate", alt: "INSEP PRO French Anatomy, Kinesiology and Biomechanics certificate" },
-  { img: "cert-clean/Gemini_Generated_Image_xaiwp0xaiwp0xaiw.jpg", title: "Certified Fitness Trainer", ar: "مدرب لياقة بدنية معتمد · TASS", en: "TASS · August–October 2023", alt: "TASS Certified Fitness Trainer certificate" },
-  { img: "cert-clean/certificate_clean.jpg", title: "Sports Nutrition Specialist", ar: "أخصائي تغذية رياضية · TASS", en: "TASS · August–October 2023", alt: "TASS Sports Nutrition Specialist certificate" },
-  { img: "cert-clean/Professional Blue-Wave Sports Nutrition Certificate.png", title: "Specialist in Sports Nutrition", ar: "أخصائي تغذية رياضية · PBLS / ESCA", en: "PBLS / ESCA · October 2023", alt: "PBLS and ESCA Sports Nutrition Specialist certificate" },
-  { img: "cert-clean/Professional Sports Nutrition Certificate.png", title: "Specialist in Sports Nutrition", ar: "أخصائي تغذية رياضية · PBLS / TASS", en: "PBLS / TASS · October 2023", alt: "PBLS and TASS Sports Nutrition Specialist certificate" },
-  { img: "cert-clean/Gemini_Generated_Image_oontm3oontm3oont.jpg", title: "Certified Fitness Program Training", ar: "برنامج تدريب اللياقة · Titanium Gym وWorld Gym", en: "Titanium Gym & World Gym · 2023", alt: "Titanium Gym and World Gym fitness training certificate" },
+  { img: "cert-nasm.jpg", title: "NASM Certified Personal Trainer", ar: "مدرب شخصي معتمد من NASM", en: "NCCA-accredited personal training", alt: "NASM Certified Personal Trainer certificate" },
+  { img: "cert-ace.jpg", title: "Strength & Conditioning Specialist", ar: "أخصائي القوة والإعداد البدني من ACE", en: "ACE-approved course · 3.00 CECs", alt: "ACE Strength and Conditioning Specialist certificate of completion" },
+  { img: "cert-tass-sc.jpg", title: "TASS Strength & Conditioning Specialist", ar: "أخصائي القوة والإعداد البدني · 80 ساعة", en: "26 March 2026 · 80 hours", alt: "TASS Strength & Conditioning Specialist certificate" },
+  { img: "cert-first-aid.jpg", title: "First Aid & Basic Life Support", ar: "الإسعافات الأولية ودعم الحياة الأساسي · الهلال الأحمر المصري", en: "Egyptian Red Crescent · June 2025", alt: "Egyptian Red Crescent First Aid and Basic Life Support certificate" },
+  { img: "cert-insep-en.jpg", title: "Anatomy, Kinesiology & Biomechanics", ar: "التشريح وعلم الحركة والميكانيكا الحيوية · INSEP PRO", en: "INSEP PRO · 80 hours · October 2024", alt: "INSEP PRO Anatomy, Kinesiology and Biomechanics certificate" },
+  { img: "cert-insep-fr.jpg", title: "Anatomie, Kinésiologie et Biomécanique", ar: "التشريح وعلم الحركة والميكانيكا الحيوية · الشهادة الفرنسية", en: "INSEP PRO · French certificate", alt: "INSEP PRO French Anatomy, Kinesiology and Biomechanics certificate" },
+  { img: "cert-tass-trainer.jpg", title: "Certified Fitness Trainer", ar: "مدرب لياقة بدنية معتمد · TASS", en: "TASS · August–October 2023", alt: "TASS Certified Fitness Trainer certificate" },
+  { img: "cert-tass-nutrition.jpg", title: "Sports Nutrition Specialist", ar: "أخصائي تغذية رياضية · TASS", en: "TASS · August–October 2023", alt: "TASS Sports Nutrition Specialist certificate" },
+  { img: "cert-pbls-esca-nutrition.jpg", title: "Specialist in Sports Nutrition", ar: "أخصائي تغذية رياضية · PBLS / ESCA", en: "PBLS / ESCA · October 2023", alt: "PBLS and ESCA Sports Nutrition Specialist certificate" },
+  { img: "cert-pbls-tass-pt.jpg", title: "Certified Personal Trainer", ar: "مدرب شخصي معتمد · PBLS / TASS", en: "PBLS / TASS · October 2023", alt: "PBLS and TASS Certified Personal Trainer certificate" },
+  { img: "cert-titanium.jpg", title: "Certified Fitness Program Training", ar: "برنامج تدريب اللياقة · Titanium Gym وWorld Gym", en: "Titanium Gym & World Gym · 2023", alt: "Titanium Gym and World Gym fitness training certificate" },
 ];
 export const gallery = [
   { img: "about.jpg", alt: "Coach Ibrahim in the gym" },
@@ -39,8 +39,8 @@ export const levels = [
   { ar: "مستواي: متقدم", en: "Level: advanced" },
 ];
 export const transformations = [
-  { img: "tr-1.jpg", months: 8 }, { img: "tr-2.jpg", months: 8 }, { img: "tr-3.jpg", months: 6 },
-  { img: "tr-4.jpg", months: 4 }, { img: "tr-5.jpg", months: 2 }, { img: "IMG_4383.PNG", months: 6 },
+  { img: "gal-curl.jpg", months: 8 }, { img: "gal-deadlift.jpg", months: 8 }, { img: "gal-red.jpg", months: 6 },
+  { img: "gal-tee.jpg", months: 4 }, { img: "about.jpg", months: 2 },
 ];
 export const questions = [
   { ar: "إيه هدفك؟", en: "What’s your goal?", options: [

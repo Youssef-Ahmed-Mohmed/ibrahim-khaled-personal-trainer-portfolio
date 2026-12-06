@@ -32,7 +32,7 @@ export default function Certificates() {
             <div className="cred rv"><span>NASM CPT</span><span>ACE</span><span>TASS</span><span>INSEP</span><span>PBLS</span></div>
           </div>
           <figure className="holder rv z">
-            <img src="/img/cert-holder.jpg" alt="Coach Ibrahim holding his NASM certificate" />
+            <img src="/img/about.jpg" alt="Coach Ibrahim Khaled" />
             <figcaption><Bi ar="شهادة NASM الأصلية" en="My NASM certificate" /></figcaption>
           </figure>
         </div>
